@@ -1,2 +1,2 @@
-# rock-paper-scissors-odin-project
+# Rock, Paper, Scissors - Odin Project
 The game of Rock, Paper, Scissors made following the Odin Project's Foundations course
